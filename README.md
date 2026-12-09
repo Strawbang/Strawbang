@@ -7,19 +7,13 @@ I modernize legacy systems on client missions, and build my own products and ope
 **Building** [Go Togother](https://gotogother.com), intercity carpooling for Thailand, on my own.
 **Writing** at [djamel-bougouffa.com](https://djamel-bougouffa.com) · **Reach me** at dbougouffa@gmail.com
 
-## rustkit-ai
+## semtree
 
-Five Rust tools I maintain to cut the token cost of AI coding agents. MIT, published on crates.io, works with Claude Code, Cursor, Windsurf and GitHub Copilot.
+**[semtree](https://github.com/Strawbang/semtree)** is my open-source project: semantic code search for large codebases, local by default. Tree-sitter parsing across 20 languages, on-device embeddings, hybrid vector and BM25 ranking, and an MCP server for coding agents. 9 crates on crates.io, MIT.
 
-| Crate | | What it does |
-|-------|--|--------------|
-| **[tersify](https://github.com/rustkit-ai/tersify)** | [![crates.io](https://img.shields.io/crates/v/tersify?style=flat-square&color=F85D7F)](https://crates.io/crates/tersify) | Strips noise from code before it reaches the model. Up to 50% fewer tokens. |
-| **[trimcp](https://github.com/rustkit-ai/trimcp)** | [![crates.io](https://img.shields.io/crates/v/trimcp?style=flat-square&color=F85D7F)](https://crates.io/crates/trimcp) | MCP proxy that compresses and caches tool output. 60 to 90% fewer tokens. |
-| **[semtree](https://github.com/rustkit-ai/semtree)** | [![crates.io](https://img.shields.io/crates/v/semtree?style=flat-square&color=F85D7F)](https://crates.io/crates/semtree) | Searches a codebase by meaning instead of by string. tree-sitter plus embeddings. |
-| **[semstore](https://github.com/rustkit-ai/semstore)** | [![crates.io](https://img.shields.io/crates/v/semstore?style=flat-square&color=F85D7F)](https://crates.io/crates/semstore) | Vector store for Rust. Embeds on device, no cloud API. |
-| **[aimemo](https://github.com/rustkit-ai/aimemo)** | [![crates.io](https://img.shields.io/crates/v/aimemo?style=flat-square&color=F85D7F)](https://crates.io/crates/aimemo) | Keeps agent memory in sync across `CLAUDE.md`, `.cursor/rules` and friends. |
-
-[github.com/rustkit-ai](https://github.com/rustkit-ai) · [rustkit-ai.github.io](https://rustkit-ai.github.io/)
+```sh
+cargo install semtree-cli
+```
 
 ## Other work
 
@@ -27,7 +21,7 @@ Five Rust tools I maintain to cut the token cost of AI coding agents. MIT, publi
 
 Upstream contributions:
 
-- **[tree-sitter/tree-sitter-rust](https://github.com/tree-sitter/tree-sitter-rust)** · Fixed the parsing of unary operators after the `..` range operator, where `..*a` was read as a binary expression instead of a prefix range.
+- **[tree-sitter/tree-sitter-rust](https://github.com/tree-sitter/tree-sitter-rust)** · Open PR to fix the parsing of unary operators after the `..` range operator, where `..*a` was read as a binary expression instead of a prefix range.
 - **[DefinitelyTyped](https://github.com/DefinitelyTyped/DefinitelyTyped)** · Added French documentation ([#66193](https://github.com/DefinitelyTyped/DefinitelyTyped/pull/66193))
 
 ## Stack
