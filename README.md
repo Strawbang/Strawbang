@@ -2,13 +2,14 @@
 
 I modernize legacy systems on client missions, and build my own products and open-source AI tooling.
 
-**Currently** at [Ippon Technologies](https://www.ippon.tech) AI Lab, building legacy modernization tools in Rust.
-**On mission** at SUEZ IWS, moving the Pléco extranet from Liferay to Angular micro-frontends.
+**Currently** at [Ippon Technologies](https://www.ippon.tech) AI Lab, where I designed and built [Lumio](https://fr.ippon.tech/ia-advisory/lumio-documentation-legacy/), AI documentation for legacy codebases, rolled out to 120+ consultants.
+**On mission** for Ippon at SUEZ IWS, on the move of the Pléco extranet from Liferay toward Angular micro-frontends.
+**Building** [Go Togother](https://gotogother.com), intercity carpooling for Thailand, on my own.
 **Writing** at [djamel-bougouffa.com](https://djamel-bougouffa.com) · **Reach me** at dbougouffa@gmail.com
 
 ## rustkit-ai
 
-Five Rust crates I maintain to cut the token cost of AI coding agents. MIT, published on crates.io, works with Claude Code, Cursor, Windsurf and GitHub Copilot.
+Five Rust tools I maintain to cut the token cost of AI coding agents. MIT, published on crates.io, works with Claude Code, Cursor, Windsurf and GitHub Copilot.
 
 | Crate | | What it does |
 |-------|--|--------------|
@@ -22,7 +23,7 @@ Five Rust crates I maintain to cut the token cost of AI coding agents. MIT, publ
 
 ## Other work
 
-**[Consultant Tracking](https://github.com/strawbang/consultant-tracking)** · Time tracking for consulting firms. Angular 14, Spring Boot 3, hexagonal architecture, Docker Swarm.
+**[benchops](https://github.com/Strawbang/benchops)** · Time tracking for consulting firms. Angular 14, Spring Boot 3, hexagonal architecture, Docker Swarm.
 
 Upstream contributions:
 
@@ -46,18 +47,18 @@ On the AI side: RAG pipelines, MCP servers, tree-sitter parsing and on-device em
 
 | Period | Role | Company |
 |--------|------|---------|
-| Mar 2026 – Present | Full-Stack Developer | SUEZ IWS (via Ippon) |
-| Feb 2026 – Present | Software Engineer, AI Lab | Ippon Technologies |
-| Nov 2025 – Feb 2026 | Software Engineer, R&D | Ippon Technologies |
+| Nov 2025 – Present | Full-Stack Software Engineer, AI Lab | Ippon Technologies (client mission: SUEZ IWS since Mar 2026) |
+| May 2025 – Present | Founder & Full-Stack Engineer | Go Togother |
 | Jan 2025 – Apr 2025 | Full-Stack Software Engineer | SYSTRAN by ChapsVision |
-| Mar 2022 – Mar 2024 | Fullstack Developer | Wemanity Group (METRO France) |
-| Sep 2020 – Feb 2022 | Fullstack Developer | Ma Formation Médicale |
+| Mar 2022 – Mar 2024 | Full-Stack Software Engineer | METRO France (via Wemanity) |
+| Oct 2020 – Dec 2021 | Full-Stack Software Engineer | Ma Formation Médicale |
 
 A few things I shipped along the way:
 
-- Built the warehouse management system used by 93 METRO France sites.
+- Designed and built Lumio at Ippon: Rust CLI, web app and MCP server on one core, now offered to Ippon's clients.
+- Led the front-end of a bonus product used by 4,000+ METRO France employees, and shipped point-of-sale, kiosk and order-tracking features across its 93 warehouses.
 - Deployed a self-hosted Rust RAG service on AWS with Terraform and GitLab OIDC.
-- Moved MaFormation Médicale from PHP to JavaScript, cutting page load time by 40%.
+- Moved Ma Formation Médicale from PHP to JavaScript.
 
 Master's degree, Expert Web Architect, Institut F2I Paris (2021). Full details on my [portfolio](https://djamel-bougouffa.com/about/).
 
