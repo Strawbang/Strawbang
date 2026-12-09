@@ -15,11 +15,7 @@ I modernize legacy systems on client missions, and build my own products and ope
 cargo install semtree-cli
 ```
 
-## Other work
-
-**[benchops](https://github.com/Strawbang/benchops)** · Time tracking for consulting firms. Angular 14, Spring Boot 3, hexagonal architecture, Docker Swarm.
-
-Upstream contributions:
+## Upstream contributions
 
 - **[tree-sitter/tree-sitter-rust](https://github.com/tree-sitter/tree-sitter-rust)** · Open PR to fix the parsing of unary operators after the `..` range operator, where `..*a` was read as a binary expression instead of a prefix range.
 - **[DefinitelyTyped](https://github.com/DefinitelyTyped/DefinitelyTyped)** · Added French documentation ([#66193](https://github.com/DefinitelyTyped/DefinitelyTyped/pull/66193))
